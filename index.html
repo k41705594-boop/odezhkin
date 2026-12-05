@@ -20,7 +20,7 @@ html{-webkit-text-size-adjust:100%}
 body{background:var(--bg);color:var(--ink);font:16px/1.5 var(--sans);min-height:100vh}
 button,input,textarea{font:inherit;color:inherit}
 button{cursor:pointer;background:none;border:0}
-.wrap{max-width:1180px;margin:0 auto;padding:0 16px}
+.wrap{max-width:760px;margin:0 auto;padding:0 16px}
 
 /* top */
 .top{display:flex;justify-content:space-between;align-items:center;padding-top:18px;padding-bottom:18px;border-bottom:1px solid var(--line)}
@@ -28,9 +28,8 @@ button{cursor:pointer;background:none;border:0}
 .brand i{font-style:italic;color:var(--acc)}
 .top small{font-size:13px;color:var(--mute)}
 
-.layout{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:56px;padding-top:40px;padding-bottom:120px;align-items:start}
-@media(max-width:960px){.layout{grid-template-columns:1fr;gap:0;padding-top:24px}}
-.layout>section{min-width:0}
+.layout{max-width:760px;padding-top:40px;padding-bottom:120px}
+@media(max-width:600px){.layout{padding-top:24px}}
 
 /* progress */
 .prog{display:flex;align-items:center;gap:14px;margin-bottom:28px;font-size:13px;color:var(--mute)}
@@ -117,50 +116,6 @@ textarea.field{min-height:96px;resize:vertical}
 .nav .sp{flex:1}
 .nav .skip{font-size:14px;color:var(--mute);text-decoration:underline;text-underline-offset:3px}
 #prevBtn[hidden]{display:none}
-.pvbtn{display:none}
-@media(max-width:960px){.pvbtn{display:inline-flex}}
-
-/* preview */
-.pv{position:sticky;top:24px}
-@media(max-width:960px){
-  .pv{position:fixed;inset:0;z-index:40;background:rgba(20,18,15,.55);display:none;align-items:center;justify-content:center;padding:16px}
-  .pv.open{display:flex}
-}
-.pvcap{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);text-align:center;margin-bottom:12px}
-@media(max-width:960px){.pvcap{color:#eee}}
-.pvclose{display:none;position:absolute;top:14px;right:16px;color:#fff;font-size:15px;border:1px solid rgba(255,255,255,.5);border-radius:99px;padding:6px 14px}
-@media(max-width:960px){.pvclose{display:block}}
-.phone{width:300px;max-width:calc(100vw - 32px);height:600px;max-height:calc(100vh - 110px);border-radius:38px;background:#141210;padding:10px;box-shadow:0 30px 60px -20px rgba(40,30,20,.35)}
-.scr{height:100%;border-radius:29px;overflow:hidden;overflow-y:auto;scrollbar-width:none;background:var(--p-bg);color:var(--p-ink);font-size:12px;transition:background .4s,color .4s}
-.scr::-webkit-scrollbar{display:none}
-.p-head{display:flex;justify-content:space-between;align-items:center;padding:24px 16px 10px}
-.p-logo{font:600 21px/1 var(--p-font)}
-.p-ic{display:flex;gap:10px}
-.p-ic i{width:16px;height:16px;border:1.5px solid currentColor;border-radius:4px;opacity:.75}
-.p-ic i:last-child{border-radius:50%}
-.p-cats{display:flex;gap:6px;padding:4px 16px 12px;overflow:hidden}
-.p-cats span{white-space:nowrap;border:1px solid color-mix(in srgb,var(--p-ink) 22%,transparent);border-radius:99px;padding:4px 10px;font-size:11px}
-.p-hero{margin:0 12px;border-radius:16px;padding:22px 16px;background:var(--p-acc);color:var(--p-on);min-height:150px;display:flex;flex-direction:column;justify-content:flex-end;position:relative;overflow:hidden;transition:background .4s}
-.p-hero small{font-size:10px;letter-spacing:.14em;text-transform:uppercase;opacity:.8}
-.p-hero b{font:500 26px/1 var(--p-font);margin:6px 0 10px;display:block}
-.p-hero u{text-decoration:none;align-self:flex-start;background:var(--p-on);color:var(--p-acc);border-radius:99px;padding:6px 12px;font-size:11px;font-weight:600}
-.p-hero svg{position:absolute;right:-6px;top:10px;width:110px;opacity:.22}
-.p-sec{display:flex;justify-content:space-between;padding:18px 16px 8px;font-weight:600}
-.p-sec span{font-weight:400;opacity:.6}
-.p-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:0 12px 16px}
-.p-it .im{aspect-ratio:3/4;border-radius:12px;background:var(--p-card);position:relative;display:flex;align-items:center;justify-content:center;transition:background .4s}
-.p-it .im svg{width:46%;opacity:.45}
-.p-it .bd{position:absolute;left:6px;top:6px;font-size:9px;font-weight:600;background:var(--p-ink);color:var(--p-bg);border-radius:99px;padding:2px 7px}
-.p-it .bd.s{background:#c8432f;color:#fff}
-.p-it p{margin-top:6px;font-size:11px;opacity:.8}
-.p-it b{font-size:12px}
-.p-it .by{display:block;margin-top:6px;text-align:center;border-radius:99px;padding:6px 0;font-size:10.5px;font-weight:600;background:var(--p-ink);color:var(--p-bg)}
-.p-band{margin:6px 12px 14px;border:1px dashed color-mix(in srgb,var(--p-ink) 30%,transparent);border-radius:12px;padding:12px;font-size:11px;display:none}
-.p-band.on{display:block}
-.p-band b{display:block;font-size:12px;margin-bottom:2px}
-.p-foot{padding:16px;border-top:1px solid color-mix(in srgb,var(--p-ink) 14%,transparent);font-size:10.5px;opacity:.75;display:flex;flex-wrap:wrap;gap:6px 12px}
-.pvnote{font-size:13px;color:var(--mute);text-align:center;margin-top:14px;max-width:300px}
-@media(max-width:960px){.pvnote{display:none}}
 
 /* final */
 .sum{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:6px 20px;margin:24px 0}
@@ -197,33 +152,10 @@ textarea.field{min-height:96px;resize:vertical}
     <div id="steps"></div>
   </section>
 
-  <aside class="pv" id="pv">
-    <button class="pvclose" id="pvClose">Закрыть</button>
-    <div>
-      <div class="pvcap">Так будет выглядеть сайт</div>
-      <div class="phone"><div class="scr" id="scr">
-        <div class="p-head"><div class="p-logo" id="pLogo">Одежкин</div><div class="p-ic"><i></i><i></i></div></div>
-        <div class="p-cats" id="pCats"></div>
-        <div class="p-hero" id="pHero">
-          <svg viewBox="0 0 100 120" fill="currentColor"><path d="M35 4h30l6 10 16 8-8 22-10-4v76H31V40l-10 4-8-22 16-8z"/></svg>
-          <small id="pHeroK">Новая коллекция</small>
-          <b>Зима <br>2026</b>
-          <u id="pHeroBtn">Смотреть каталог</u>
-        </div>
-        <div class="p-sec">Новинки <span>Все →</span></div>
-        <div class="p-grid" id="pGrid"></div>
-        <div class="p-band" id="pBandSize"><b>Таблица размеров</b>Подберите размер по обхвату груди и талии</div>
-        <div class="p-band" id="pBandRev"><b>Отзывы ★ 4,9</b>«Платье село идеально, доставили за 2 дня»</div>
-        <div class="p-foot" id="pFoot"></div>
-      </div></div>
-      <p class="pvnote">Превью меняется, пока вы отвечаете. Настоящий сайт будет с вашими фото и товарами.</p>
-    </div>
-  </aside>
 </main>
 
 <nav class="nav"><div class="wrap">
   <button class="btn ghost" id="prevBtn">←</button>
-  <button class="btn ghost pvbtn" id="pvBtn">Превью</button>
   <span class="sp"></span>
   <button class="skip" id="skipBtn">Пропустить</button>
   <button class="btn main" id="nextBtn">Начать</button>
@@ -232,104 +164,85 @@ textarea.field{min-height:96px;resize:vertical}
 
 <script>
 const WA = '79059520727';
-const PRICES = {vitrina:7000, shop:15000, pay:22000};
-const PKG_NAME = {vitrina:'Сайт-витрина', shop:'Интернет-магазин', pay:'Магазин с онлайн-оплатой', help:'Помогите выбрать'};
 
 const STYLES = {
-  light:  {name:'Светлый минимализм', d:'Много воздуха, акцент на фото', bg:'#f7f5f1', ink:'#1a1a1a', acc:'#1a1a1a', on:'#f7f5f1', card:'#e9e5de', font:"'Onest',sans-serif"},
-  warm:   {name:'Тёплый бутик', d:'Бежевый, уютный, «дорого»', bg:'#efe6da', ink:'#3b2a20', acc:'#8a5a3c', on:'#f6eee5', card:'#e0d2c1', font:"'Cormorant Garamond',serif"},
-  bright: {name:'Яркий, молодёжный', d:'Смелые цвета, акции, энергия', bg:'#ffffff', ink:'#141414', acc:'#ff4d2e', on:'#ffffff', card:'#f1efec', font:"'Onest',sans-serif"},
-  dark:   {name:'Строгий премиум', d:'Тёмный фон, золото, бренд', bg:'#151413', ink:'#efe9df', acc:'#c9a96e', on:'#151413', card:'#26231f', font:"'Cormorant Garamond',serif"}
+  light:  {name:'Светлый, минималистичный', d:'Белый фон, много воздуха', bg:'#f7f5f1', ink:'#1a1a1a', acc:'#1a1a1a', card:'#e9e5de', font:"'Onest',sans-serif"},
+  warm:   {name:'Тёплый, уютный', d:'Бежевые и коричневые тона', bg:'#efe6da', ink:'#3b2a20', acc:'#8a5a3c', card:'#e0d2c1', font:"'Cormorant Garamond',serif"},
+  bright: {name:'Яркий', d:'Сочные цвета, заметные акции', bg:'#ffffff', ink:'#141414', acc:'#ff4d2e', card:'#f1efec', font:"'Onest',sans-serif"},
+  dark:   {name:'Тёмный, дорогой', d:'Чёрный фон, золотые акценты', bg:'#151413', ink:'#efe9df', acc:'#c9a96e', card:'#26231f', font:"'Cormorant Garamond',serif"}
 };
 const ACCENTS = ['#7a3e2b','#c8432f','#d6536d','#c9a96e','#2f6b4a','#22344f','#5b4b8a','#1a1a1a'];
 
-/* question types: single, multi, chips(multi), chip1(single chips), text, area, style, accent */
+/* types: single (cards), chips (many), chip1 (one), text, area, style, accent */
 const STEPS = [
  {id:'intro'},
- {title:'Какой <em>формат</em> сайта вам ближе?', lead:'Можно выбрать сейчас, а потом поменять — это не окончательное решение.', qs:[
-   {id:'pkg', type:'single', cls:'', opts:[
-     {v:'vitrina', t:'Сайт-витрина', s:'Красивый каталог, заказ — в ваш Telegram или MAX', li:['до 15 товаров','кнопка «Заказать» открывает чат с вами','о магазине, доставка, отзывы, контакты'], meta:'Готово за 3–4 дня'},
-     {v:'shop', t:'Интернет-магазин', tag:'Советуем', s:'Полноценный магазин с корзиной — под дропшиппинг', li:['каталог до 100 товаров с разделами','фильтры по размеру, цвету, цене','корзина и оформление заказа','заказы приходят вам в Telegram','товары добавляете сами через Google Таблицу'], meta:'Готово за 5–7 дней'},
-     {v:'pay', t:'Магазин с онлайн-оплатой', s:'Всё из «Интернет-магазина» + оплата на сайте', li:['оплата картой и СБП (ЮKassa)','промокоды, «Новинки» и «Хиты»','оферта, доставка, возврат — всё по закону','нужно ИП или самозанятость'], meta:'Готово за 7–10 дней'},
-     {v:'help', t:'Не знаю — помогите выбрать', s:'Ответьте на вопросы дальше, и я посоветую лучший вариант'}
-   ]}
+ {title:'О <em>магазине</em>', qs:[
+   {id:'name', type:'text', label:'Как назвать сайт', ph:'Одежкин', def:'Одежкин'},
+   {id:'cats', type:'chips', label:'Что вы продаёте', hint:'Можно выбрать несколько', opts:['Женская одежда','Мужская одежда','Детская одежда','Платья','Верхняя одежда','Трикотаж','Джинсы и брюки','Домашняя одежда','Большие размеры','Обувь','Сумки и аксессуары'], other:true},
+   {id:'count', type:'chip1', label:'Сколько товаров будет на сайте сначала', opts:['до 15','15–50','50–100','больше 100']},
+   {id:'sizes', type:'chips', label:'Какие размеры', opts:['XS–XL','42–56','Большие (54+)','Детские','Один размер']}
  ]},
- {title:'Расскажите о <em>магазине</em>', lead:'Чтобы сразу сделать правильные разделы каталога.', qs:[
-   {id:'name', type:'text', label:'Название на сайте', ph:'Одежкин', def:'Одежкин'},
-   {id:'cats', type:'chips', label:'Что продаёте', hint:'Отметьте всё, что есть или будет', opts:['Женская одежда','Мужская одежда','Детская одежда','Платья','Верхняя одежда','Трикотаж','Джинсы и брюки','Спорт и домашняя','Большие размеры','Обувь','Сумки и аксессуары','Бельё'], other:true},
-   {id:'count', type:'chip1', label:'Сколько товаров будет на сайте на старте', opts:['до 15','15–50','50–100','больше 100','пока не знаю']},
-   {id:'pricerange', type:'chip1', label:'Средняя цена вещи', opts:['до 1 500 ₽','1 500–4 000 ₽','4 000–10 000 ₽','дороже 10 000 ₽']},
-   {id:'sizes', type:'chips', label:'Какие размеры', opts:['XS–XL','42–56 (рос.)','Большие 54+','Детские','Единый размер']}
+ {title:'Как покупатель будет <em>заказывать</em>', qs:[
+   {id:'how', type:'single', label:'Что происходит, когда покупателю понравилась вещь', opts:[
+     {v:'Кнопка «Заказать» — пишет мне в мессенджер', t:'Нажимает «Заказать» и пишет мне', s:'Открывается чат с вами в Telegram или MAX, дальше договариваетесь сами'},
+     {v:'Корзина и оформление заказа на сайте', t:'Кладёт в корзину и оформляет заказ на сайте', s:'Указывает размер, адрес, телефон — вам приходит готовый заказ'},
+     {v:'Корзина + оплата картой на сайте', t:'Оформляет и сразу оплачивает на сайте', s:'Картой или по СБП. Для этого нужно ИП или самозанятость'}
+   ]},
+   {id:'orders', type:'chips', label:'Куда вам присылать заказы', opts:['Telegram','MAX','WhatsApp','На почту']},
+   {id:'pay', type:'chips', label:'Как покупатели платят', opts:['Переводом на карту','Наличными при получении','При получении в СДЭК / на Почте','Картой на сайте']}
  ]},
- {title:'Кто ваши <em>покупатели</em>?', lead:'От этого зависят тексты, стиль и как сайт будут находить в Яндексе.', qs:[
-   {id:'aud', type:'chips', label:'Кто чаще покупает', opts:['Девушки 18–25','Женщины 25–40','Женщины 40+','Мамы для детей','Мужчины','Покупают в подарок']},
-   {id:'geo', type:'chips', label:'Куда продаёте', opts:['Москва и область','Вся Россия','Страны СНГ']},
-   {id:'strong', type:'chips', label:'Чем вы лучше маркетплейсов', hint:'Это станет главным на первом экране', opts:['Низкие цены','Качество, проверяем каждую вещь','Помогаем подобрать размер','Быстрая доставка','Уникальные модели','Живое общение, как с подругой','Примерка перед покупкой'], other:true}
+ {title:'Что будет <em>на сайте</em>', lead:'Отметьте всё, что хотите видеть.', qs:[
+   {id:'blocks', type:'chips', label:'Разделы', opts:['Каталог по категориям','Новинки','Хиты продаж','Скидки и акции','Таблица размеров','Отзывы покупателей','О магазине','Доставка и оплата','Обмен и возврат','Ответы на частые вопросы','Ссылки на Telegram и MAX','Адрес и карта']},
+   {id:'filters', type:'chips', label:'Как искать товары в каталоге', opts:['По категории','По размеру','По цвету','По цене','Поиск по названию']},
+   {id:'card', type:'chips', label:'Что видно у каждого товара', opts:['Несколько фото','Видео','Цена','Старая цена (скидка)','Размеры в наличии','Цвета','Состав и уход','Описание']},
+   {id:'more', type:'area', label:'Что ещё хотите на сайте', ph:'Всё, что придёт в голову'}
  ]},
- {title:'Какой <em>стиль</em> вам нравится?', lead:'Нажмите — превью справа сразу поменяется. Это просто настроение, детали подгоним.', previewHint:true, qs:[
-   {id:'style', type:'style', label:'Общее настроение'},
-   {id:'accent', type:'accent', label:'Фирменный цвет', hint:'Если не знаете — оставьте «на ваш вкус»'},
-   {id:'logo', type:'chip1', label:'Логотип', opts:['Есть, пришлю','Нет — сделайте красивое название шрифтом','Нет — хочу нарисованный логотип']}
+ {title:'<em>Внешний вид</em>', qs:[
+   {id:'style', type:'style', label:'Какой стиль нравится'},
+   {id:'accent', type:'accent', label:'Любимый цвет для сайта'},
+   {id:'logo', type:'chip1', label:'Логотип', opts:['Есть, пришлю','Нет, просто напишите название красиво','Нет, хочу логотип']}
  ]},
- {title:'Что будет <em>на сайте</em>?', lead:'Я уже отметил то, что обычно нужно магазину одежды. Уберите лишнее или добавьте.', qs:[
-   {id:'blocks', type:'chips', label:'Разделы и блоки', def:['Новинки','Хиты продаж','Таблица размеров','Отзывы покупателей','О магазине','Доставка и оплата','Обмен и возврат','Ссылки на Telegram и MAX'], opts:['Новинки','Хиты продаж','Скидки и акции','Таблица размеров','Готовые образы (луки)','Отзывы покупателей','О магазине','Доставка и оплата','Обмен и возврат','Вопросы и ответы','Подарочные сертификаты','Ссылки на Telegram и MAX','Карта и адрес шоурума']},
-   {id:'card', type:'chips', label:'Что показать в карточке товара', def:['Несколько фото','Размеры в наличии','Цвета','Состав и уход'], opts:['Несколько фото','Видео','Размеры в наличии','Цвета','Состав и уход','Параметры модели на фото','«С этим носят»','Старая цена (скидка)']}
+ {title:'<em>Доставка</em>', qs:[
+   {id:'deliv', type:'chips', label:'Как доставляете', opts:['СДЭК','Почта России','Яндекс Доставка','Курьер по Москве','Самовывоз']},
+   {id:'freedel', type:'text', label:'Бесплатная доставка — от какой суммы', ph:'например, от 5 000 ₽, или «нет»'},
+   {id:'ret', type:'chip1', label:'Можно ли вернуть или обменять вещь', opts:['Да, возврат и обмен','Только обмен размера','Нет']}
  ]},
- {title:'Как будут приходить <em>заказы</em>?', lead:'Покупатель оформил заказ — куда вам прислать уведомление и как он платит.', qs:[
-   {id:'orders', type:'chips', label:'Куда присылать заказы', opts:['Telegram','MAX','WhatsApp','На почту']},
-   {id:'pay', type:'chips', label:'Как покупатели платят', opts:['Перевод на карту','Наличными при получении','Наложенный платёж (СДЭК/Почта)','Онлайн на сайте — картой и СБП']},
-   {id:'legal', type:'chip1', label:'Оформление', hint:'Нужно только для онлайн-оплаты на сайте', opts:['Есть ИП','Я самозанятая','Пока нет, но могу оформить','Пока не нужно']},
-   {id:'promo', type:'chip1', label:'Промокоды и скидки', opts:['Да, нужны','Нет','Потом']}
+ {title:'<em>Товары</em>', qs:[
+   {id:'src', type:'chip1', label:'Откуда товары', opts:['Свои, со склада','От поставщиков (дропшиппинг)','И свои, и от поставщиков']},
+   {id:'add', type:'chip1', label:'Кто будет добавлять новые товары', opts:['Я сама','Хочу присылать вам']},
+   {id:'photos', type:'chip1', label:'Фото товаров', opts:['Есть свои','Беру у поставщиков','Пока мало фото']}
  ]},
- {title:'<em>Доставка</em> и возврат', lead:'Распишу всё на сайте понятно, чтобы покупатели меньше писали с вопросами.', qs:[
-   {id:'deliv', type:'chips', label:'Как доставляете', opts:['СДЭК','Почта России','Яндекс Доставка','Boxberry','Курьер по Москве','Самовывоз / шоурум','Пункты Ozon / WB']},
-   {id:'freedel', type:'text', label:'Бесплатная доставка — от какой суммы?', ph:'например, от 5 000 ₽ или «нет»'},
-   {id:'ret', type:'chip1', label:'Обмен и возврат', opts:['Обмен и возврат 14 дней','Только обмен размера','Без возврата','Решим потом']},
-   {id:'fitting', type:'chip1', label:'Примерка при получении', opts:['Да','Нет','Иногда (по договорённости)']}
- ]},
- {title:'Товары и <em>дропшиппинг</em>', lead:'Сделаю так, чтобы вы добавляли товары сами за пару минут, без программиста.', qs:[
-   {id:'src', type:'chip1', label:'Откуда товары', opts:['Свой склад','Поставщики (дропшиппинг)','И то, и другое']},
-   {id:'add', type:'single', cls:'c2', opts:[
-     {v:'Через Google Таблицу', t:'Сама, через Google Таблицу', s:'Вставили фото, цену, размеры — товар появился на сайте'},
-     {v:'Пришлю — добавьте вы', t:'Буду присылать вам', s:'Скидываете фото и цены, я добавляю'}
-   ], label:'Как добавлять новые товары'},
-   {id:'markup', type:'chip1', label:'Автонаценка на цену поставщика', hint:'Вписали цену поставщика — на сайте сразу ваша цена', opts:['Да, удобно','Нет, цены ставлю сама']},
-   {id:'photos', type:'chip1', label:'Фото товаров', opts:['Свои фото есть','Фото от поставщиков','Нужно и то, и другое','Пока мало фото']}
- ]},
- {title:'<em>Контакты</em> и адрес сайта', lead:'Всё, что будет в шапке и подвале сайта. Можно заполнить не всё.', qs:[
-   {id:'domain', type:'chip1', label:'Адрес сайта', hint:'Свой домен стоит около 500–900 ₽ в год, оформим вместе', opts:['odezhkin.ru','одежкин.рф','Другой — напишу','Пока бесплатный адрес']},
+ {title:'<em>Контакты</em>', lead:'Это будет на сайте. Заполните, что есть.', qs:[
+   {id:'domain', type:'text', label:'Адрес сайта, если есть пожелания', ph:'например, odezhkin.ru'},
    {id:'tg', type:'text', label:'Ссылка на Telegram-канал', ph:'t.me/...'},
    {id:'max', type:'text', label:'Ссылка на канал в MAX', ph:'max.ru/...'},
    {id:'phone', type:'text', label:'Телефон для покупателей', ph:'+7 ...'},
-   {id:'addr', type:'text', label:'Адрес шоурума или самовывоза', ph:'если есть'},
-   {id:'hours', type:'text', label:'Когда отвечаете на заказы', ph:'например, ежедневно 10:00–21:00'}
+   {id:'addr', type:'text', label:'Адрес (если есть самовывоз)', ph:''},
+   {id:'hours', type:'text', label:'Часы работы', ph:'например, каждый день 10:00–21:00'}
  ]},
- {title:'Последний <em>шаг</em>', lead:'Сроки и пожелания — и всё.', qs:[
+ {title:'И последнее', qs:[
    {id:'when', type:'chip1', label:'Когда нужен сайт', opts:['Как можно скорее','До Нового года','В январе','Не спешу']},
-   {id:'likes', type:'area', label:'Сайты или магазины, которые вам нравятся', ph:'Можно ссылки или названия — например, 12 Storeez, Love Republic, любой канал'},
-   {id:'wish', type:'area', label:'Что ещё важно', ph:'Любые пожелания, сомнения, вопросы — напишите как есть'}
+   {id:'likes', type:'area', label:'Сайты, которые вам нравятся', ph:'Ссылки или названия, если есть'},
+   {id:'wish', type:'area', label:'Пожелания и вопросы', ph:'Напишите как есть'}
  ]},
  {id:'final'}
 ];
 
 /* state */
 let A = {}, cur = 0;
-try{ A = JSON.parse(localStorage.getItem('odz-brief')||'{}'); cur = +localStorage.getItem('odz-step')||0 }catch(e){}
-STEPS.forEach(s=>(s.qs||[]).forEach(q=>{ if(A[q.id]===undefined && q.def!==undefined) A[q.id]= Array.isArray(q.def)?[...q.def]:q.def }));
-if(!A.style) A.style='warm';
-if(!A.accent) A.accent='auto';
-const save=()=>{try{localStorage.setItem('odz-brief',JSON.stringify(A));localStorage.setItem('odz-step',cur)}catch(e){}};
+try{ A = JSON.parse(localStorage.getItem('odz2')||'{}'); cur = +localStorage.getItem('odz2-step')||0 }catch(e){}
+STEPS.forEach(s=>(s.qs||[]).forEach(q=>{ if(A[q.id]===undefined && q.def!==undefined) A[q.id]=q.def }));
+const save=()=>{try{localStorage.setItem('odz2',JSON.stringify(A));localStorage.setItem('odz2-step',cur)}catch(e){}};
 
 const $=s=>document.querySelector(s), esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const host=$('#steps');
 
 function renderQ(q){
   let h=`<div class="q" data-q="${q.id}">`;
-  if(q.label) h+=`<div class="ql">${q.label}</div>`;
-  if(q.hint) h+=`<div class="hint">${q.hint}</div>`; else if(q.label) h+='<div class="hint"></div>';
+  if(q.label) h+=`<div class="ql">${q.label}</div><div class="hint">${q.hint||''}</div>`;
   const val=A[q.id];
   if(q.type==='single'){
-    h+=`<div class="cards ${q.cls||''}">`+q.opts.map(o=>`<button class="card ${val===o.v?'sel':''}" data-v="${esc(o.v)}"><b>${o.t}${o.tag?`<span class="tag">${o.tag}</span>`:''}</b>${o.s?`<span>${o.s}</span>`:''}${o.li?'<ul>'+o.li.map(l=>`<li>${l}</li>`).join('')+'</ul>':''}${o.meta?`<div class="meta">${o.meta}</div>`:''}</button>`).join('')+'</div>';
+    h+=`<div class="cards">`+q.opts.map(o=>`<button class="card ${val===o.v?'sel':''}" data-v="${esc(o.v)}"><b>${o.t}</b>${o.s?`<span>${o.s}</span>`:''}</button>`).join('')+'</div>';
   }else if(q.type==='chips'||q.type==='chip1'){
     const arr=Array.isArray(val)?val:[val];
     h+=`<div class="chips">`+q.opts.map(o=>`<button class="chip ${arr.includes(o)?'sel':''}" data-v="${esc(o)}">${o}</button>`).join('')+'</div>';
@@ -341,62 +254,54 @@ function renderQ(q){
   }else if(q.type==='style'){
     h+=`<div class="styles">`+Object.entries(STYLES).map(([k,s])=>`<button class="sty ${val===k?'sel':''}" data-v="${k}"><div class="sw" style="background:${s.bg};color:${s.ink}"><i style="background:${s.acc}"></i><i style="background:${s.card}"></i><strong style="font-family:${s.font}">Аа</strong></div><div><b>${s.name}</b><span>${s.d}</span></div></button>`).join('')+'</div>';
   }else if(q.type==='accent'){
-    h+=`<div class="dots"><button class="dot auto ${val==='auto'?'sel':''}" data-v="auto" title="На ваш вкус"></button>`+ACCENTS.map(c=>`<button class="dot ${val===c?'sel':''}" data-v="${c}" style="background:${c}" title="${c}"></button>`).join('')+'</div><div class="hint" style="margin-top:8px">Первый кружок — «на ваш вкус»</div>';
+    h+=`<div class="dots"><button class="dot auto ${val==='auto'?'sel':''}" data-v="auto" title="Любой"></button>`+ACCENTS.map(c=>`<button class="dot ${val===c?'sel':''}" data-v="${c}" style="background:${c}"></button>`).join('')+'</div><div class="hint" style="margin-top:8px">Разноцветный кружок — «выберите сами»</div>';
   }
   return h+'</div>';
 }
 
 function renderStep(){
-  const s=STEPS[cur];
+  const s=STEPS[cur], n=STEPS.length-2;
   let h='';
   if(s.id==='intro'){
     h=`<div class="kicker">Зульфия, здравствуйте!</div>
-    <h1>Соберите сайт <em>«Одежкина»</em> под себя</h1>
-    <p class="lead">10 коротких шагов, около 5 минут. Отвечайте, как удобно: многое уже выбрано за вас, любой вопрос можно пропустить. Справа сразу видно, как будет выглядеть сайт. После анкеты останется только прислать фото.</p>
+    <h1>Каким будет сайт <em>«Одежкина»</em> — решаете вы</h1>
+    <p class="lead">Отметьте, что хотите видеть на сайте. Это займёт около 5 минут, любой вопрос можно пропустить. В конце одна кнопка — и я получу ваши ответы.</p>
     <div class="perks">
-      <div><b>0 ₽ заранее</b><span>Платите, только когда сайт готов и нравится</span></div>
-      <div><b>5–7 дней</b><span>от анкеты до готового магазина</span></div>
+      <div><b>Без предоплаты</b><span>оплата, только когда сайт готов и нравится</span></div>
       <div><b>Месяц правок</b><span>бесплатно, после запуска</span></div>
-      <div><b>Хостинг — 0 ₽</b><span>без ежемесячных платежей</span></div>
-    </div>
-    <div class="why"><p>Каналы хороши для тех, кто уже с вами. Сайт приводит новых: его находят в Яндексе, товары не теряются в ленте, а заказ — в два касания.</p><small>И это ваш магазин, без комиссий маркетплейсов.</small></div>`;
+    </div>`;
   }else if(s.id==='final'){
-    const pkg=A.pkg, pr=PRICES[pkg];
-    h=`<div class="kicker">Готово</div><h2>Спасибо! <em>Вот ваш сайт</em> на бумаге</h2>
-    <p class="lead">Проверьте и отправьте мне одной кнопкой. Если что-то хочется поменять — нажмите «←» и поправьте.</p>
+    h=`<div class="kicker">Готово</div><h2>Спасибо! <em>Проверьте</em> ответы</h2>
+    <p class="lead">Если что-то хочется поменять — нажмите «←». Если всё верно — отправьте мне.</p>
     <dl class="sum">${summary().map(([k,v])=>`<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`).join('')||'<div><dd>Пока ничего не выбрано</dd></div>'}</dl>
-    ${pr?`<div class="price"><div><small>${PKG_NAME[pkg]}</small><strong>${pr.toLocaleString('ru-RU')} ₽</strong></div><p>Оплата только после результата, без предоплаты. Месяц правок и хостинг — бесплатно.</p></div>`
-      :`<div class="price"><div><small>Стоимость</small><strong>от 7 000 ₽</strong></div><p>По вашим ответам посоветую лучший вариант и назову точную цену. Оплата — только после результата.</p></div>`}
-    <ol class="steps4">
-      <li>Вы отправляете анкету<span>одна кнопка ниже</span></li>
-      <li>Через 2–3 дня — первый вариант сайта<span>смотрите с телефона, ничего не платите</span></li>
-      <li>Правим до «вот это моё»<span>сколько нужно</span></li>
-      <li>Запускаем — и только тогда оплата<span>плюс месяц бесплатных правок</span></li>
-    </ol>
     <div class="send">
       <a class="btn wa" id="waBtn" target="_blank" rel="noopener">Отправить в WhatsApp</a>
-      <button class="btn ghost" id="copyBtn">Скопировать для Telegram / MAX</button>
+      <button class="btn ghost" id="copyBtn">Скопировать текст</button>
     </div>
-    <div class="bring"><b>Что прислать потом</b><ul><li>10–20 фото товаров (можно с телефона или от поставщиков)</li><li>Логотип, если есть</li><li>Пару отзывов покупателей — скриншоты из чатов подойдут</li></ul></div>`;
+    <ol class="steps4">
+      <li>Вы отправляете ответы</li>
+      <li>Через 2–3 дня я показываю первый вариант сайта</li>
+      <li>Правим, пока не понравится</li>
+      <li>Запускаем — и только тогда оплата</li>
+    </ol>
+    <div class="bring"><b>Что понадобится потом</b><ul><li>Фото товаров</li><li>Логотип, если есть</li><li>Пара отзывов покупателей — скриншоты подойдут</li></ul></div>`;
   }else{
-    h=`<div class="kicker">Шаг ${cur} из ${STEPS.length-2}</div><h2>${s.title}</h2><p class="lead">${s.lead||''}</p>`+s.qs.map(renderQ).join('');
+    h=`<div class="kicker">Шаг ${cur} из ${n}</div><h2>${s.title}</h2>${s.lead?`<p class="lead">${s.lead}</p>`:''}`+s.qs.map(renderQ).join('');
   }
   host.innerHTML=`<div class="step on">${h}</div>`;
-  // nav
   const last=cur===STEPS.length-1;
   $('#prevBtn').hidden=cur===0;
-  $('#nextBtn').textContent= cur===0?'Начать →': cur===STEPS.length-2?'Готово →':'Дальше →';
+  $('#nextBtn').textContent= cur===0?'Начать →': cur===n?'Готово →':'Дальше →';
   $('#nextBtn').style.display=last?'none':'';
   $('#skipBtn').style.display=(cur===0||last)?'none':'';
-  const n=STEPS.length-1;
-  $('#progBar').style.width=(cur/n*100)+'%';
-  $('#progTxt').textContent= cur===0?'5 минут': last?'Готово':`${Math.round(cur/n*100)}%`;
+  $('#progBar').style.width=(cur/(n+1)*100)+'%';
+  $('#progTxt').textContent= cur===0?'5 минут': last?'Готово':`${cur} / ${n}`;
   if(last){
     const msg=buildMsg();
     $('#waBtn').href=`https://wa.me/${WA}?text=${encodeURIComponent(msg)}`;
-    $('#copyBtn').onclick=()=>{ (navigator.clipboard?navigator.clipboard.writeText(msg):Promise.reject()).then(()=>toast('Скопировано — вставьте в чат с Кириллом')).catch(()=>{prompt('Скопируйте текст:',msg)}) };
+    $('#copyBtn').onclick=()=>{ (navigator.clipboard?navigator.clipboard.writeText(msg):Promise.reject()).then(()=>toast('Скопировано')).catch(()=>{prompt('Скопируйте текст:',msg)}) };
   }
-  save(); preview();
+  save();
   window.scrollTo({top:0,behavior:'smooth'});
 }
 
@@ -407,31 +312,25 @@ host.addEventListener('click',e=>{
     const arr=Array.isArray(A[qid])?A[qid]:[]; const i=arr.indexOf(v);
     i<0?arr.push(v):arr.splice(i,1); A[qid]=arr; b.classList.toggle('sel');
   }else{
-    A[qid]= (A[qid]===v && q.type==='chip1')?undefined:v;
+    A[qid]= A[qid]===v?undefined:v;
     b.parentElement.querySelectorAll('[data-v]').forEach(x=>x.classList.toggle('sel',x.dataset.v===A[qid]));
   }
-  save(); preview();
+  save();
 });
 host.addEventListener('input',e=>{
   const t=e.target;
   if(t.dataset.t) A[t.dataset.t]=t.value;
   if(t.dataset.other) A[t.dataset.other+'_other']=t.value;
-  save(); preview();
+  save();
 });
 function findQ(id){for(const s of STEPS)for(const q of (s.qs||[]))if(q.id===id)return q}
 
-$('#nextBtn').onclick=()=>{ if(cur<STEPS.length-1){cur++;renderStep()} };
-$('#skipBtn').onclick=()=>{ if(cur<STEPS.length-1){cur++;renderStep()} };
+$('#nextBtn').onclick=$('#skipBtn').onclick=()=>{ if(cur<STEPS.length-1){cur++;renderStep()} };
 $('#prevBtn').onclick=()=>{ if(cur>0){cur--;renderStep()} };
-$('#pvBtn').onclick=()=>$('#pv').classList.add('open');
-$('#pvClose').onclick=()=>$('#pv').classList.remove('open');
-$('#pv').onclick=e=>{ if(e.target.id==='pv') $('#pv').classList.remove('open') };
 
-/* summary + message */
-const LABELS={pkg:'Формат',name:'Название',cats:'Что продаём',count:'Товаров на старте',pricerange:'Средняя цена',sizes:'Размеры',aud:'Покупатели',geo:'География',strong:'Чем лучше',style:'Стиль',accent:'Фирменный цвет',logo:'Логотип',blocks:'Разделы',card:'В карточке товара',orders:'Заказы приходят',pay:'Оплата',legal:'Оформление',promo:'Промокоды',deliv:'Доставка',freedel:'Бесплатная доставка',ret:'Обмен/возврат',fitting:'Примерка',src:'Откуда товары',add:'Добавление товаров',markup:'Автонаценка',photos:'Фото товаров',domain:'Адрес сайта',tg:'Telegram',max:'MAX',phone:'Телефон',addr:'Адрес',hours:'Часы работы',when:'Когда нужен',likes:'Нравятся',wish:'Пожелания'};
+const LABELS={name:'Название',cats:'Что продаём',count:'Товаров сначала',sizes:'Размеры',how:'Как заказывают',orders:'Заказы присылать',pay:'Оплата',blocks:'Разделы',filters:'Поиск в каталоге',card:'У товара',more:'Ещё на сайте',style:'Стиль',accent:'Цвет',logo:'Логотип',deliv:'Доставка',freedel:'Бесплатная доставка',ret:'Возврат/обмен',src:'Откуда товары',add:'Добавляет товары',photos:'Фото',domain:'Адрес сайта',tg:'Telegram',max:'MAX',phone:'Телефон',addr:'Адрес',hours:'Часы работы',when:'Когда нужен',likes:'Нравятся',wish:'Пожелания'};
 function fmt(k){
   let v=A[k];
-  if(k==='pkg') v=PKG_NAME[v];
   if(k==='style') v=STYLES[v]&&STYLES[v].name;
   if(k==='accent') v= v==='auto'?'на ваш вкус':v;
   if(Array.isArray(v)) v=v.join(', ');
@@ -439,44 +338,8 @@ function fmt(k){
   return v&&String(v).trim()?String(v).trim():'';
 }
 function summary(){ return Object.keys(LABELS).map(k=>[LABELS[k],fmt(k)]).filter(x=>x[1]) }
-function buildMsg(){
-  return 'Кирилл, здравствуйте! Заполнила анкету по сайту «Одежкин»:\n\n'+summary().map(([k,v])=>`• ${k}: ${v}`).join('\n');
-}
+function buildMsg(){ return 'Кирилл, здравствуйте! Мои ответы по сайту «Одежкин»:\n\n'+summary().map(([k,v])=>`• ${k}: ${v}`).join('\n') }
 function toast(t){const el=$('#toast');el.textContent=t;el.classList.add('on');setTimeout(()=>el.classList.remove('on'),2400)}
-
-/* live preview */
-const ICONS={
-  dress:'<path d="M38 6h24l-4 18 14 36-6 50H30l-6-50 14-36z"/>',
-  top:'<path d="M35 8h30l8 10 16 8-8 22-10-4v66H29V44l-10 4-8-22 16-8z"/>',
-  coat:'<path d="M36 6h28l20 14-6 30-8-2v62H30V48l-8 2-6-30z"/>',
-  pants:'<path d="M28 8h44l6 102H58l-8-66-8 66H22z"/>'
-};
-const ITEMS=[['Платье миди','dress','4 290'],['Свитер оверсайз','top','3 190'],['Пальто','coat','8 900'],['Брюки палаццо','pants','2 790']];
-function preview(){
-  const s=STYLES[A.style]||STYLES.warm, r=document.documentElement.style, scr=$('#scr').style;
-  const acc= A.accent&&A.accent!=='auto'?A.accent:s.acc;
-  scr.setProperty('--p-bg',s.bg); scr.setProperty('--p-ink',s.ink); scr.setProperty('--p-acc',acc);
-  scr.setProperty('--p-on', A.accent&&A.accent!=='auto'&&A.style!=='dark'?'#ffffff':s.on);
-  scr.setProperty('--p-card',s.card); scr.setProperty('--p-font',s.font);
-  $('#pLogo').textContent=(A.name||'Одежкин').trim()||'Одежкин';
-  const cats=(Array.isArray(A.cats)&&A.cats.length?A.cats:['Женская одежда','Платья','Верхняя одежда','Трикотаж']).map(c=>c.replace(' одежда',''));
-  $('#pCats').innerHTML=['Все',...cats].slice(0,6).map(c=>`<span>${esc(c)}</span>`).join('');
-  const bl=Array.isArray(A.blocks)?A.blocks:[];
-  const sale=bl.includes('Скидки и акции'), hits=bl.includes('Хиты продаж'), news=bl.includes('Новинки');
-  $('#pHeroK').textContent= sale?'Скидки до −30%':'Новая коллекция';
-  const vit=A.pkg==='vitrina';
-  const ch=(Array.isArray(A.orders)&&A.orders[0])||'Telegram';
-  $('#pGrid').innerHTML=ITEMS.map((it,i)=>{
-    let bd=''; if(i===0&&news) bd='<span class="bd">NEW</span>'; else if(i===1&&hits) bd='<span class="bd">ХИТ</span>'; else if(i===2&&sale) bd='<span class="bd s">−20%</span>';
-    return `<div class="p-it"><div class="im">${bd}<svg viewBox="0 0 100 120" fill="currentColor">${ICONS[it[1]]}</svg></div><p>${it[0]}</p><b>${it[2]} ₽</b><span class="by">${vit?'Заказать в '+esc(ch):'В корзину'}</span></div>`;
-  }).join('');
-  $('#pBandSize').classList.toggle('on',bl.includes('Таблица размеров'));
-  $('#pBandRev').classList.toggle('on',bl.includes('Отзывы покупателей'));
-  const foot=['Доставка','Обмен и возврат','Контакты'];
-  if(A.tg||(Array.isArray(A.orders)&&A.orders.includes('Telegram'))||bl.includes('Ссылки на Telegram и MAX')) foot.push('Telegram');
-  if(A.max||bl.includes('Ссылки на Telegram и MAX')) foot.push('MAX');
-  $('#pFoot').innerHTML=foot.map(f=>`<span>${f}</span>`).join('')+`<span style="width:100%;opacity:.7">© ${esc($('#pLogo').textContent)}, 2026${A.domain&&!/Другой|бесплатный/.test(A.domain)?' · '+esc(A.domain):''}</span>`;
-}
 
 if(cur>=STEPS.length) cur=0;
 renderStep();
