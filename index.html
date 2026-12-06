@@ -75,10 +75,10 @@ h2{font:500 clamp(32px,4.4vw,44px)/1.05 var(--serif);margin-bottom:10px}
 .chip.sel{background:var(--ink);border-color:var(--ink);color:#fff}
 
 /* styles */
-.styles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.styles{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px}
 .sty{text-align:left;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--paper);transition:.2s}
 .sty.sel{border-color:var(--ink);box-shadow:0 0 0 1px var(--ink)}
-.sty .sw{height:92px;display:flex;align-items:flex-end;padding:12px;gap:6px}
+.sty .sw{height:64px;display:flex;align-items:flex-end;padding:12px;gap:6px}
 .sty .sw i{width:22px;height:22px;border-radius:50%;border:1px solid rgba(0,0,0,.12)}
 .sty .sw strong{margin-left:auto;font-size:26px;line-height:1}
 .sty div:last-child{padding:12px 14px}
@@ -166,10 +166,16 @@ textarea.field{min-height:96px;resize:vertical}
 const WA = '79059520727';
 
 const STYLES = {
-  light:  {name:'Светлый, минималистичный', d:'Белый фон, много воздуха', bg:'#f7f5f1', ink:'#1a1a1a', acc:'#1a1a1a', card:'#e9e5de', font:"'Onest',sans-serif"},
+  light:  {name:'Светлый', d:'Белый фон, много воздуха', bg:'#f7f5f1', ink:'#1a1a1a', acc:'#1a1a1a', card:'#e9e5de', font:"'Onest',sans-serif"},
   warm:   {name:'Тёплый, уютный', d:'Бежевые и коричневые тона', bg:'#efe6da', ink:'#3b2a20', acc:'#8a5a3c', card:'#e0d2c1', font:"'Cormorant Garamond',serif"},
   bright: {name:'Яркий', d:'Сочные цвета, заметные акции', bg:'#ffffff', ink:'#141414', acc:'#ff4d2e', card:'#f1efec', font:"'Onest',sans-serif"},
-  dark:   {name:'Тёмный, дорогой', d:'Чёрный фон, золотые акценты', bg:'#151413', ink:'#efe9df', acc:'#c9a96e', card:'#26231f', font:"'Cormorant Garamond',serif"}
+  dark:   {name:'Тёмный, дорогой', d:'Чёрный фон, золотые акценты', bg:'#151413', ink:'#efe9df', acc:'#c9a96e', card:'#26231f', font:"'Cormorant Garamond',serif"},
+  pink:   {name:'Нежный розовый', d:'Пудровые, розовые тона', bg:'#f8ece9', ink:'#3a2428', acc:'#d48a95', card:'#efd9d6', font:"'Cormorant Garamond',serif"},
+  green:  {name:'Природный зелёный', d:'Оливковые, спокойные тона', bg:'#eef0e6', ink:'#262b1e', acc:'#5f6f3a', card:'#dde2cf', font:"'Onest',sans-serif"},
+  navy:   {name:'Морской синий', d:'Белый с тёмно-синим', bg:'#f3f5f8', ink:'#14213d', acc:'#22344f', card:'#dde3ec', font:"'Onest',sans-serif"},
+  pastel: {name:'Пастельный', d:'Лаванда, мягкие цвета', bg:'#f4f1fa', ink:'#2a2540', acc:'#9b8ac9', card:'#e5e0f2', font:"'Onest',sans-serif"},
+  wine:   {name:'Бордовый', d:'Глубокий винный, элегантный', bg:'#f6efed', ink:'#2c1418', acc:'#7d1f2c', card:'#ead8d6', font:"'Cormorant Garamond',serif"},
+  mono:   {name:'Чёрно-белый', d:'Строгая классика', bg:'#ffffff', ink:'#000000', acc:'#000000', card:'#ececec', font:"'Onest',sans-serif"}
 };
 const ACCENTS = ['#7a3e2b','#c8432f','#d6536d','#c9a96e','#2f6b4a','#22344f','#5b4b8a','#1a1a1a'];
 
@@ -187,30 +193,30 @@ const STEPS = [
  {title:'Как покупатели будут оплачивать?', lead:'Можно выбрать несколько.', qs:[
    {id:'pay', type:'chips', opts:['Картой или СБП прямо на сайте','Переводом на карту после заказа','При получении','Пока не знаю']}
  ]},
- {title:'Куда вам должны приходить заказы?', lead:'Можно выбрать несколько.', qs:[
-   {id:'orders', type:'chips', opts:['Telegram','MAX','WhatsApp','Звонок по телефону']}
+ {title:'Куда вам должны приходить заказы?', lead:'Можно выбрать несколько. DIKIDI — приложение, где клиенты записываются и оставляют заявки онлайн, а вам приходят уведомления.', qs:[
+   {id:'orders', type:'chips', opts:['Telegram','MAX','WhatsApp','DIKIDI','На почту']}
  ]},
  {title:'Откуда у вас товары?', qs:[
    {id:'src', type:'single', opts:[
      {v:'Свои', t:'Свои', s:'Товар у вас на руках'},
      {v:'От поставщиков (дропшиппинг)', t:'От поставщиков', s:'Продаёте с сайта, а отправляет поставщик'},
      {v:'И свои, и от поставщиков', t:'И то, и другое'}
-   ]}
+   ], other:true}
  ]},
  {title:'Сколько примерно товаров будет на сайте?', qs:[
    {id:'count', type:'chip1', opts:['До 15','15–50','50–100','Больше 100']}
  ]},
  {title:'Кто будет добавлять новые товары?', qs:[
    {id:'add', type:'single', opts:[
-     {v:'Сама', t:'Я сама', s:'Сделаю так, чтобы это было просто — как заполнить табличку'},
+     {v:'Сама', t:'Сама', s:'Это просто — как заполнить табличку'},
      {v:'Буду присылать вам', t:'Буду присылать вам', s:'Скидываете фото и цены, я добавляю'}
    ]}
  ]},
  {title:'Как вы доставляете?', lead:'Можно выбрать несколько.', qs:[
-   {id:'deliv', type:'chips', opts:['СДЭК','Почта России','Яндекс Доставка','Курьер по Москве','Самовывоз'], other:true}
+   {id:'deliv', type:'chips', opts:['СДЭК','Почта России','Яндекс Доставка','Курьер по Москве','Самовывоз','Пока не доставляю'], other:true}
  ]},
- {title:'Какой стиль вам ближе?', qs:[
-   {id:'style', type:'style'}
+ {title:'Какие цвета вам ближе?', lead:'Выберите вариант или напишите свой.', qs:[
+   {id:'style', type:'style', other:true}
  ]},
  {title:'Ваши контакты для сайта', lead:'Заполните, что есть.', qs:[
    {id:'tg', type:'text', label:'Telegram-канал', ph:'ссылка'},
@@ -241,7 +247,6 @@ function renderQ(q){
   }else if(q.type==='chips'||q.type==='chip1'){
     const arr=Array.isArray(val)?val:[val];
     h+=`<div class="chips">`+q.opts.map(o=>`<button class="chip ${arr.includes(o)?'sel':''}" data-v="${esc(o)}">${o}</button>`).join('')+'</div>';
-    if(q.other) h+=`<input class="field" style="margin-top:10px" data-other="${q.id}" placeholder="Другое — напишите" value="${esc(A[q.id+'_other']||'')}">`;
   }else if(q.type==='text'){
     h+=`<input class="field" data-t="${q.id}" placeholder="${esc(q.ph||'')}" value="${esc(val||'')}">`;
   }else if(q.type==='area'){
@@ -251,6 +256,7 @@ function renderQ(q){
   }else if(q.type==='accent'){
     h+=`<div class="dots"><button class="dot auto ${val==='auto'?'sel':''}" data-v="auto" title="Любой"></button>`+ACCENTS.map(c=>`<button class="dot ${val===c?'sel':''}" data-v="${c}" style="background:${c}"></button>`).join('')+'</div><div class="hint" style="margin-top:8px">Разноцветный кружок — «выберите сами»</div>';
   }
+  if(q.other) h+=`<input class="field" style="margin-top:10px" data-other="${q.id}" placeholder="Другое — напишите" value="${esc(A[q.id+'_other']||'')}">`;
   return h+'</div>';
 }
 
@@ -323,7 +329,7 @@ function findQ(id){for(const s of STEPS)for(const q of (s.qs||[]))if(q.id===id)r
 $('#nextBtn').onclick=$('#skipBtn').onclick=()=>{ if(cur<STEPS.length-1){cur++;renderStep()} };
 $('#prevBtn').onclick=()=>{ if(cur>0){cur--;renderStep()} };
 
-const LABELS={type:'Какой сайт',pay:'Оплата',orders:'Заказы приходят',src:'Товары',count:'Сколько товаров',add:'Добавляет товары',deliv:'Доставка',style:'Стиль',tg:'Telegram',max:'MAX',phone:'Телефон',wish:'Пожелания'};
+const LABELS={type:'Какой сайт',pay:'Оплата',orders:'Заказы приходят',src:'Товары',count:'Сколько товаров',add:'Добавляет товары',deliv:'Доставка',style:'Цвета',tg:'Telegram',max:'MAX',phone:'Телефон',wish:'Пожелания'};
 function fmt(k){
   let v=A[k];
   if(k==='style') v=STYLES[v]&&STYLES[v].name;
