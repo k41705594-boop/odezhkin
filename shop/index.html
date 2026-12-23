@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Одежкин — женская одежда с доставкой</title>
-<meta name="description" content="Одежкин — яркая женская одежда. Доставка по России, примерка перед оплатой.">
+<title>Одежкин — одежда и обувь с доставкой</title>
+<meta name="description" content="Одежкин — одежда и обувь. Доставка по России, примерка перед оплатой.">
 <meta name="theme-color" content="#ffffff">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -34,7 +34,7 @@ a{color:inherit;text-decoration:none;-webkit-tap-highlight-color:transparent}
 .eyebrow{font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase}
 
 /* bar + header */
-.bar{background:var(--sun);text-align:center;font-size:13px;font-weight:500;padding:8px 16px}
+.bar{background:var(--ink);color:#fff;text-align:center;font-size:13px;font-weight:500;padding:8px 16px}
 .hd{position:sticky;top:0;z-index:40;background:#fff;border-bottom:1px solid var(--line)}
 .hd-in{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:68px}
 .nav{display:flex;gap:28px;font-size:14px;font-weight:500}
@@ -59,7 +59,7 @@ a{color:inherit;text-decoration:none;-webkit-tap-highlight-color:transparent}
 .hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);min-height:calc(100vh - 104px);max-height:860px}
 .hero-img{position:relative;overflow:hidden;background:#e9a640}
 .hero-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 25%}
-.hero-txt{background:var(--sun);display:flex;flex-direction:column;justify-content:center;padding:60px 7vw 60px 6vw;position:relative;overflow:hidden}
+.hero-txt{background:#fde4d6;display:flex;flex-direction:column;justify-content:center;padding:60px 7vw 60px 6vw;position:relative;overflow:hidden}
 .hero-txt h1{font-size:clamp(38px,4.3vw,72px);line-height:1;letter-spacing:-.045em;font-weight:600;margin:22px 0 24px}
 .hero-txt p{font-size:18px;max-width:400px;color:#3d3a33}
 .hero-btns{display:flex;align-items:center;gap:28px;margin-top:36px;flex-wrap:wrap}
@@ -194,7 +194,7 @@ details p{padding:0 0 22px;color:var(--mut);max-width:620px}
 .cols{display:flex;gap:12px}
 .col{width:34px;height:34px;border-radius:50%;box-shadow:inset 0 0 0 1px rgba(0,0,0,.15);outline:1.5px solid transparent;outline-offset:3px}
 .col.on{outline-color:var(--ink)}
-.sizes{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}
+.sizes{display:grid;grid-template-columns:repeat(auto-fit,minmax(52px,1fr));gap:6px}
 .sz{height:48px;border:1px solid var(--line);font-weight:600;font-size:14px;transition:all .15s}
 .sz:hover{border-color:var(--ink)}
 .sz.on{background:var(--ink);color:#fff;border-color:var(--ink)}
@@ -371,6 +371,7 @@ details p{padding:0 0 22px;color:var(--mut);max-width:620px}
       <a href="#catalog" data-go="new">Новинки</a>
       <a href="#catalog" data-go="dress">Платья</a>
       <a href="#catalog" data-go="outer">Верхняя одежда</a>
+      <a href="#catalog" data-go="shoes">Обувь</a>
       <a href="#catalog" data-go="all">Каталог</a>
       <a href="#catalog" data-go="sale" class="sale">Sale</a>
     </nav>
@@ -391,7 +392,7 @@ details p{padding:0 0 22px;color:var(--mut);max-width:620px}
     <div class="hero-txt">
       <span class="eyebrow">Новая коллекция</span>
       <h1>Яркое настроение на каждый день</h1>
-      <p>Платья, костюмы и верхняя одежда в цветах, которые поднимают настроение. Доставим по всей России — оплата после примерки.</p>
+      <p>Одежда и обувь в цветах, которые поднимают настроение. Доставим по всей России — оплата после примерки.</p>
       <div class="hero-btns">
         <a href="#catalog" class="btn btn-ink" data-go="new">Смотреть новинки</a>
         <a href="#catalog" class="lnk" data-go="all">Весь каталог</a>
@@ -406,7 +407,7 @@ details p{padding:0 0 22px;color:var(--mut);max-width:620px}
       <div class="cats">
         <a href="#catalog" class="cat" data-go="dress"><img src="img/1591369822096.jpg" alt="" loading="lazy"><span>Платья <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></span></a>
         <a href="#catalog" class="cat" data-go="outer"><img src="img/1608234808654.jpg" alt="" loading="lazy"><span>Жакеты и верх <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></span></a>
-        <a href="#catalog" class="cat" data-go="bottom"><img src="img/1594633312681.jpg" alt="" loading="lazy"><span>Брюки и юбки <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></span></a>
+        <a href="#catalog" class="cat" data-go="shoes"><img src="img/1543163521.jpg" alt="" loading="lazy"><span>Обувь <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></span></a>
         <a href="#catalog" class="cat" data-go="bag"><img src="img/1590874103328.jpg" alt="" loading="lazy"><span>Сумки <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></span></a>
       </div>
     </section>
@@ -478,7 +479,7 @@ details p{padding:0 0 22px;color:var(--mut);max-width:620px}
 <footer class="ft">
   <div class="wrap">
     <div class="ft-in">
-      <div><a href="#top" class="logo">одежкин<i></i></a><p style="margin-top:16px;max-width:300px">Яркая женская одежда с доставкой по всей России.</p></div>
+      <div><a href="#top" class="logo">одежкин<i></i></a><p style="margin-top:16px;max-width:300px">Одежда и обувь с доставкой по всей России.</p></div>
       <div><h4>Покупателям</h4><a href="#catalog" data-go="all">Каталог</a><a href="#info">Доставка и оплата</a><a href="#info">Обмен и возврат</a></div>
       <div><h4>Связаться</h4><a href="#" onclick="return false">Telegram</a><a href="#" onclick="return false">MAX</a><a href="#" onclick="return false">+7 (900) 000-00-00</a></div>
       <div><h4>Работаем</h4><p>Ежедневно 10:00–21:00</p><p>Заказы на сайте — 24/7</p></div>
@@ -498,6 +499,7 @@ details p{padding:0 0 22px;color:var(--mut);max-width:620px}
     <a href="#catalog" data-close data-go="outer">Жакеты и верх</a>
     <a href="#catalog" data-close data-go="bottom">Брюки и юбки</a>
     <a href="#catalog" data-close data-go="top">Кофты и футболки</a>
+    <a href="#catalog" data-close data-go="shoes">Обувь</a>
     <a href="#catalog" data-close data-go="bag">Сумки</a>
     <a href="#catalog" data-close data-go="kids">Детям</a>
     <a href="#catalog" data-close data-go="fav">Избранное</a>
@@ -546,8 +548,8 @@ details p{padding:0 0 22px;color:var(--mut);max-width:620px}
 <div class="toast" id="toast"><img id="t-img" src="data:," alt=""><div><b id="t-h">Добавлено в корзину</b><span id="t-txt"></span></div><button id="t-go">Корзина</button></div>
 
 <script>
-const C={red:['#d9312b','красный'],blk:['#1a1a1a','чёрный'],wht:['#f6f3ee','молочный'],blu:['#3f63d8','синий'],den:['#7d9cc4','деним'],yel:['#ffd84a','жёлтый'],grn:['#5f6a4b','хаки'],cml:['#c3925f','карамель'],gry:['#a3a09b','серый'],plm:['#7b2d6b','слива'],pdr:['#efc1b4','пудровый'],pink:['#f28bab','розовый'],org:['#f0913a','оранжевый']};
-const CATS={dress:'Платья',outer:'Жакеты и верх',top:'Кофты и футболки',bottom:'Брюки и юбки',bag:'Сумки',kids:'Детям'};
+const C={red:['#d9312b','красный'],blk:['#1a1a1a','чёрный'],wht:['#f6f3ee','молочный'],blu:['#3f63d8','синий'],den:['#7d9cc4','деним'],yel:['#ffd84a','жёлтый'],grn:['#5f6a4b','хаки'],cml:['#c3925f','карамель'],gry:['#a3a09b','серый'],plm:['#7b2d6b','слива'],pdr:['#efc1b4','пудровый'],pink:['#f28bab','розовый'],org:['#f0913a','оранжевый'],crm:['#e8d9c4','бежевый'],brn:['#5a3a2a','коричневый']};
+const CATS={dress:'Платья',outer:'Жакеты и верх',top:'Кофты и футболки',bottom:'Брюки и юбки',shoes:'Обувь',bag:'Сумки',kids:'Детям'};
 const RAW=[
  [1,'Платье миди в цветочек','dress',4990,6490,'1572804013309','',['red','org']],
  [2,'Платье-рубашка из денима','dress',3790,0,'1591369822096','new',['den','blu']],
@@ -564,11 +566,17 @@ const RAW=[
  [13,'Сумка каркасная','bag',3990,0,'1584917865442','new',['red','blk']],
  [14,'Сумка плетёная','bag',2990,3990,'1590874103328','',['cml']],
  [15,'Детская футболка','kids',990,0,'1622290291468','new',['wht','pink']],
- [16,'Детский костюм','kids',2690,0,'1519238263530','',['blu']]
+ [16,'Детский костюм','kids',2690,0,'1519238263530','',['blu']],
+ [17,'Туфли с цветочным принтом','shoes',5490,0,'1543163521','new',['blu','pink']],
+ [18,'Сандалии на платформе','shoes',3990,4990,'1562273138','',['plm','blk']],
+ [19,'Туфли-лодочки','shoes',4490,0,'1596703263926','',['blk','crm']],
+ [20,'Кеды из кожи','shoes',3790,0,'1603808033192','new',['wht','crm']],
+ [21,'Лодочки на шпильке','shoes',4990,0,'1535043934128','',['crm','blk']],
+ [22,'Ботинки из кожи','shoes',6990,8490,'1608256246200','',['brn','blk']]
 ];
-const DESC={dress:'Лёгкая ткань, которая не мнётся и приятна к телу. Хорошо держит форму и подходит и на каждый день, и на праздник.',outer:'Плотная костюмная ткань, свободный крой. Носите с джинсами, платьем или брюками.',top:'Мягкий хлопок, свободный крой. Не садится после стирки.',bottom:'Высокая посадка, удобная длина. Хорошо тянутся и не вытягиваются.',bag:'Вмещает телефон, кошелёк и косметичку. Регулируемый ремень.',kids:'Хлопок 100%, мягкие швы. Не садится после стирки.'};
-const COMP={dress:'Вискоза 70%, полиэстер 30%',outer:'Полиэстер 65%, вискоза 35%',top:'Хлопок 100%',bottom:'Хлопок 78%, полиэстер 20%, эластан 2%',bag:'Экокожа',kids:'Хлопок 100%'};
-const POP=[2,5,3,9,4,1,12,6,7,11,8,10,13,14,15,16];
+const DESC={dress:'Лёгкая ткань, которая не мнётся и приятна к телу. Хорошо держит форму и подходит и на каждый день, и на праздник.',outer:'Плотная костюмная ткань, свободный крой. Носите с джинсами, платьем или брюками.',top:'Мягкий хлопок, свободный крой. Не садится после стирки.',bottom:'Высокая посадка, удобная длина. Хорошо тянутся и не вытягиваются.',shoes:'Натуральная кожа и мягкая стелька — удобно весь день. Размер соответствует российскому.',bag:'Вмещает телефон, кошелёк и косметичку. Регулируемый ремень.',kids:'Хлопок 100%, мягкие швы. Не садится после стирки.'};
+const COMP={dress:'Вискоза 70%, полиэстер 30%',outer:'Полиэстер 65%, вискоза 35%',top:'Хлопок 100%',bottom:'Хлопок 78%, полиэстер 20%, эластан 2%',shoes:'Натуральная кожа, подошва — термополиуретан',bag:'Экокожа',kids:'Хлопок 100%'};
+const POP=[2,5,3,9,4,1,12,6,7,11,8,10,13,14,15,16,2.5,6.5,9.5,4.5,11.5,7.5];
 const PR=RAW.map((a,i)=>({id:a[0],name:a[1],cat:a[2],price:a[3],old:a[4],img:'img/'+a[5]+'.jpg',tag:a[6],cols:a[7],pop:POP[i]}));
 const byId=id=>PR.find(p=>p.id===id);
 const SZ=['XS','S','M','L','XL'],SZK=['98','110','122','134','146'];
@@ -581,10 +589,10 @@ const store=(k,v)=>{try{if(v===undefined)return JSON.parse(localStorage.getItem(
 let cart=store('od3-cart')||[],fav=store('od3-fav')||[],promo=store('od3-promo')||'',filt='all',query='';
 const PROMOS={'ПРИВЕТ':.1,'PRIVET':.1};
 const heart='<svg viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10.2A4.2 4.2 0 0 1 12 7.3a4.2 4.2 0 0 1 7.5 2.5C19.5 15.4 12 20 12 20Z"/></svg>';
-const sizesOf=p=>p.cat==='bag'?['Один размер']:p.cat==='kids'?SZK:SZ;
+const sizesOf=p=>p.cat==='bag'?['Один размер']:p.cat==='kids'?SZK:p.cat==='shoes'?['36','37','38','39','40','41']:SZ;
 const outOf=p=>p.cat==='bag'?-1:p.id%3===0?(p.id*2)%5:-1;
 
-const TABS=[['all','Все'],['new','Новинки'],['dress','Платья'],['outer','Жакеты'],['top','Кофты и футболки'],['bottom','Брюки и юбки'],['bag','Сумки'],['kids','Детям'],['sale','Sale'],['fav','Избранное']];
+const TABS=[['all','Все'],['new','Новинки'],['dress','Платья'],['outer','Жакеты'],['top','Кофты и футболки'],['bottom','Брюки и юбки'],['shoes','Обувь'],['bag','Сумки'],['kids','Детям'],['sale','Sale'],['fav','Избранное']];
 const TITLES={all:'Каталог',new:'Новинки',sale:'Sale',fav:'Избранное',...CATS};
 
 function list(){
@@ -637,7 +645,7 @@ function openP(id){
   const out=outOf(p);
   $('#pm-sizes').className='sizes'+(p.cat==='bag'?' one':'');
   $('#pm-sizes').innerHTML=sizesOf(p).map((s,i)=>`<button class="sz${sel.s===s?' on':''}" data-sz="${s}"${i===out?' disabled title="Нет в наличии"':''}>${s}</button>`).join('');
-  $('#pm-tbl').style.display=p.cat==='bag'||p.cat==='kids'?'none':'';
+  $('#pm-tbl').style.display=p.cat==='bag'||p.cat==='kids'||p.cat==='shoes'?'none':'';
   $('#stbl').classList.remove('on');$('#pm-hint').textContent='';
   $('#pm-desc').innerHTML=esc(DESC[p.cat])+`<br><br><span style="color:var(--mut)">Состав:</span> ${COMP[p.cat]}`;
   $('#pm-fav').classList.toggle('on',fav.includes(p.id));
