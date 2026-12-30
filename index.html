@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Одежкин — вопросы о сайте</title>
-<meta name="description" content="Анкета: соберите сайт магазина «Одежкин» под себя за 5 минут">
+<title>Одёжино — вопросы о сайте</title>
+<meta name="description" content="Анкета: соберите сайт магазина «Одёжино» под себя за 5 минут">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Onest:wght@400;500;600&display=swap" rel="stylesheet">
@@ -142,7 +142,7 @@ textarea.field{min-height:96px;resize:vertical}
 <body>
 
 <header class="wrap top">
-  <div class="brand">Одежкин <i>· сайт</i></div>
+  <div class="brand">Одёжино <i>· сайт</i></div>
   <small>Анкета от студии BLINK</small>
 </header>
 
@@ -339,7 +339,7 @@ function fmt(k){
   return v&&String(v).trim()?String(v).trim():'';
 }
 function summary(){ return Object.keys(LABELS).map(k=>[LABELS[k],fmt(k)]).filter(x=>x[1]) }
-function buildMsg(){ return 'Кирилл, здравствуйте! Мои ответы по сайту «Одежкин»:\n\n'+summary().map(([k,v])=>`• ${k}: ${v}`).join('\n') }
+function buildMsg(){ return 'Кирилл, здравствуйте! Мои ответы по сайту «Одёжино»:\n\n'+summary().map(([k,v])=>`• ${k}: ${v}`).join('\n') }
 function toast(t){const el=$('#toast');el.textContent=t;el.classList.add('on');setTimeout(()=>el.classList.remove('on'),2400)}
 
 if(cur>=STEPS.length) cur=0;
