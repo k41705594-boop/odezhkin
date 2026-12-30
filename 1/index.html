@@ -380,6 +380,16 @@ details p{padding:0 0 22px;color:var(--mut);max-width:620px}
 .pm-th{position:absolute;left:16px;bottom:16px;display:flex;gap:8px}.pm-th img{position:static;width:60px;height:80px;border-radius:10px;border:2px solid #fff;cursor:pointer}
 @media (max-width:860px){.hero{grid-template-columns:1fr}.hero-txt{order:0;padding:36px 20px 44px}.hero-img{height:54vh}.shop{grid-template-columns:1fr}.shop-t{padding:40px 24px}.shop>img{height:300px}.perks{grid-template-columns:1fr}.perk,.perk:nth-child(3){border-left:0;padding-left:0;border-top:1px solid var(--line)}.perk:first-child{border-top:0}}
 @media (max-width:600px){.cat,.pc-img,.shop{border-radius:16px}.fav{width:36px;height:36px;right:6px;top:6px}.demo{display:none}}
+
+.demo{display:none}
+@media (min-width:601px) and (max-width:1100px){
+  .hero{grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);min-height:0;max-height:none}
+  .hero-txt{order:-1;padding:40px 24px 40px 28px}.hero-txt h1{font-size:clamp(30px,4.6vw,50px);margin-bottom:18px}.hero-txt p{font-size:16px}
+  .hero .btn{padding:0 24px}.hero-btns{margin-top:26px}
+  .hero-img{height:auto;aspect-ratio:.86;align-self:stretch}
+}
+.hero-img img,.hero-img img:last-child{object-position:50% 40%}
+@media (min-width:1101px){.hero{height:calc(100vh - 104px);min-height:500px;max-height:820px}.hero-img{min-height:0;height:100%}.hero-txt{padding-top:32px;padding-bottom:32px}}
 </style>
 </head>
 <body>
